@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Não Choraxx</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0a0a0a;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+img {
+    width: 95%;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px black;
+}
+
+h1 {
+    color: #ff2e2e;
+    margin-top: 20px;
+    font-size: 2.2em;
+}
+
+button {
+    font-size: 2.5em;
+    padding: 30px 100px;
+    border-radius: 120px;
+    border: none;
+    cursor: pointer;
+    margin-top: 30px;
+    background: linear-gradient(135deg, red, darkred);
+    color: white;
+    box-shadow: 0 0 60px red;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 20px red; }
+    50% { box-shadow: 0 0 70px red; }
+    100% { box-shadow: 0 0 20px red; }
+}
+
+#frase {
+    margin-top: 25px;
+    font-size: 1.6em;
+    min-height: 40px;
+    color: #ffdede;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- IMAGEM EMBUTIDA -->
+<img src="Gemini_Generated_Image_yst4n8yst4n8yst4.png" alt="Perdedor detectado">
+
+<h1>Você entrou aqui… então perdeu 😭🎮</h1>
+
+<button onclick="perdi()">😭 PERDI 😭</button>
+
+<div id="frase"></div>
+
+<footer>
+    Não Choraxx © — perdeu até abrindo o site 😂
+</footer>
+
+</div>
+
+<audio id="som">
+    <source src="https://www.soundjay.com/misc/sounds/fail-buzzer-02.mp3">
+</audio>
+
+<script>
+const frases = [
+    "Foi lag 😭",
+    "Controle bugou",
+    "GG fácil pra eles",
+    "Nunca mais jogo (mentira)",
+    "Time horrível",
+    "Perdi feio",
+    "Essa doeu 😭",
+    "O jogo roubou"
+];
+
+function perdi() {
+    const som = document.getElementById("som");
+    som.currentTime = 0;
+    som.play();
+
+    document.getElementById("frase").innerText =
+        frases[Math.floor(Math.random() * frases.length)];
+}
+</script>
+
+</body>
+</html>
